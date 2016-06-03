@@ -6,7 +6,7 @@ Cookie 工具类.
 
 ## 1:创建Cookie 
 
-####### 1.1.创建一个name名字是`shopName`,value是`feilong`的 Cookie 
+###### 1.1.创建一个name名字是`shopName`,value是`feilong`的 Cookie 
 
 (通常出于安全起见,存放到Cookie的值需要加密或者混淆,此处为了举例方便使用原码)
 
@@ -17,7 +17,7 @@ Cookie 工具类.
 
 注意:该方法创建的cookie,有效期是默认值 `-1`,即浏览器退出就删除 
 
-####### 1.2.如果想给该cookie加个`过期时间`,有效期一天
+###### 1.2.如果想给该cookie加个`过期时间`,有效期一天
 
 如: 
 ```JAVA
@@ -25,7 +25,7 @@ Cookie 工具类.
 	CookieUtil.addCookie("shopName","feilong", TimeInterval.SECONDS_PER_DAY,response) 
 ```
 
-####### 1.3.如果还想给该cookie加上`httpOnly`等标识
+###### 1.3.如果还想给该cookie加上`httpOnly`等标识
 
 ```JAVA
 
