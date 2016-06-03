@@ -40,7 +40,7 @@ Cookie 工具类.
 
 ## 2:获取Cookie 
 
-###### 2.1.可以使用 getCookie(HttpServletRequest, String)来获得 Cookie `对象` 
+###### 2.1.获得 Cookie `对象` 
 
 ```JAVA
 
@@ -48,7 +48,7 @@ Cookie 工具类.
 ```
 
 
-###### 2.2.更多的时候,可以使用 getCookieValue(HttpServletRequest, String)来获得Cookie对象的`字符串值`
+###### 2.2.获得Cookie对象的`字符串值`
 
 ```JAVA
 
@@ -58,27 +58,27 @@ Cookie 工具类.
 返回 `feilong` 字符串 
 
 
-###### 3.当然,你也可以使用 getCookieMap(HttpServletRequest)来获得 所有的Cookie `name`和`value`组成的`map` 
+###### 3.获得所有的Cookie `name`和`value`组成的`map` 
 
 ```JAVA
 
 	CookieUtil.getCookieMap(request) 
 ```
 
-使用场景,如 `com.feilong.servlet.http.RequestLogBuilder.build()`
-
 ------------------------------------------------------------
 
 ## 3:删除Cookie 
 
-###### 3.1.可以使用 deleteCookie(String, HttpServletResponse)来删除Cookie 
+###### 3.1.删除名字是 `shopName` 的Cookie 
 
 ```JAVA
 
 	CookieUtil.deleteCookie(request, "shopName") 
 ```
 
-###### 3.2.特殊时候,由于Cookie原先保存时候设置了`path`属性,可以使用 deleteCookie(CookieEntity, HttpServletResponse)来删除Cookie 
+###### 3.2.删除有`path`路径的cookie
+
+特殊时候,由于Cookie原先保存时候设置了`path`属性,那么我们需要如此这般
 
 ```JAVA
 
