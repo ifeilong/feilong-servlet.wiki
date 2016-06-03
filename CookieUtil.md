@@ -6,7 +6,8 @@ Cookie 工具类.
 
 ## 1:创建Cookie 
 
-#### 1.1.创建一个name名字是shopName,value是feilong的 Cookie (通常出于安全起见,存放到Cookie的值需要加密或者混淆,此处为了举例方便使用原码)
+
+##### 1.1.创建一个name名字是shopName,value是feilong的 Cookie (通常出于安全起见,存放到Cookie的值需要加密或者混淆,此处为了举例方便使用原码)
 可以调用addCookie(String, String, HttpServletResponse)
 如: 
 
@@ -36,6 +37,8 @@ Cookie 工具类.
 ```
  
 此外,如果有特殊需求,还可以对cookieEntity设置 path,domain等属性 
+
+------------------------------------------------------------
 
 ## 2:获取Cookie 
 
@@ -67,6 +70,8 @@ Cookie 工具类.
 ```
 
 使用场景,如 com.feilong.servlet.http.RequestLogBuilder.build() 
+
+------------------------------------------------------------
 
 ## 3:删除Cookie 
 
