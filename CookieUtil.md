@@ -78,7 +78,7 @@ Cookie 工具类.
 	CookieUtil.deleteCookie(request, "shopName") 
 ```
 
-##### 3.2.特殊时候,由于Cookie原先保存时候设置了path属性,可以使用 deleteCookie(CookieEntity, HttpServletResponse)来删除Cookie 
+##### 3.2.特殊时候,由于Cookie原先保存时候设置了`path`属性,可以使用 deleteCookie(CookieEntity, HttpServletResponse)来删除Cookie 
 
 ```JAVA
 
