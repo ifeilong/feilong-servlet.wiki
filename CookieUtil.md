@@ -1,6 +1,6 @@
 Cookie 工具类. 
 
-注意:该类创建Cookie仅支持Servlet3以上的版本 
+注意:该类创建Cookie仅支持`Servlet3`以上的版本 
 
 使用说明:
 
