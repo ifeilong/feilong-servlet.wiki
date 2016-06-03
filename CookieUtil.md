@@ -2,10 +2,9 @@ Cookie 工具类.
 
 注意:该类创建Cookie仅支持Servlet3以上的版本 
 
-#使用说明:
+使用说明:
 
 ## 1:创建Cookie 
-
 
 ##### 1.1.创建一个name名字是shopName,value是feilong的 Cookie (通常出于安全起见,存放到Cookie的值需要加密或者混淆,此处为了举例方便使用原码)
 可以调用addCookie(String, String, HttpServletResponse)
@@ -18,7 +17,7 @@ Cookie 工具类.
 
 注意:该方法创建的cookie,有效期是默认值 -1,即浏览器退出就删除 
 
-#### 1.2.如果想给该cookie加个过期时间,有效期一天,可以调用 addCookie(String, String, int, HttpServletResponse)
+##### 1.2.如果想给该cookie加个过期时间,有效期一天,可以调用 addCookie(String, String, int, HttpServletResponse)
 如: 
 
 ```JAVA
