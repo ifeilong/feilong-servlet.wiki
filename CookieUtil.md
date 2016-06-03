@@ -15,7 +15,7 @@ Cookie 工具类.
 	CookieUtil.addCookie("shopName","feilong",response) 
 ```
 
-注意:该方法创建的cookie,有效期是默认值 `-1`,即浏览器退出就删除 
+注意:该方法创建的cookie,为`会话Cookie`,有效期是默认值 `-1`,即浏览器退出就删除 
 
 ###### 1.2.如果想给该cookie加个`过期时间`,有效期一天
 
